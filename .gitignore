@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+lead_gen_state.json
+leads.csv
+leads.json
